@@ -1,0 +1,27 @@
+# Folder bawaan Unity yang wajib diabaikan
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+
+# Folder buatan otomatis oleh Visual Studio / pembuat kode
+.vs/
+DerivedData/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svclog
+*.com.unity.ide.vscode/
+
+# OS junk files
+.DS_Store
+Thumbs.db
